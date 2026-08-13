@@ -1,0 +1,19 @@
+{
+  "candidateId": "e3e22495-f401-4e43-9b6d-5b20d3adaf20",
+  "projectId": "c52053e6-e5cb-446d-a055-ed1564393907",
+  "runId": "9fbab646-1163-48ce-a210-f60f1055c91b",
+  "conversationId": "827247fb-833d-414f-9182-199da7ed522a",
+  "provenance": {
+    "summary": "Detected from CLONE_AUDIT.md after a successful run.",
+    "detectedAt": 1786589780673
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "CLONE_AUDIT.md",
+      "label": "CLONE_AUDIT.md",
+      "size": 4407,
+      "copied": true
+    }
+  ]
+}
